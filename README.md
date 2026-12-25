@@ -91,7 +91,7 @@ License    : GNU Affero General Public License v3.0
   <br />
 
 <!-- BOT:LATEST_RELEASE:START -->
-> Grab the latest installers & packages from [**GitHub Releases**](https://github.com/RoxyBasicNeedBot/Krypton-Player/releases/latest).
+> Grab the latest installers & packages from [**GitHub Releases**](https://github.com/Arup-04/Krypton-Player/releases/latest).
 <!-- BOT:LATEST_RELEASE:END -->
 
   <br />
@@ -477,9 +477,9 @@ License    : GNU Affero General Public License v3.0
 
 | ⭐ Stars | 🍴 Forks | 📥 Total Downloads | 👀 Watchers | 🏷️ Latest Release | 🐛 Open Issues |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **26** | **13** | **0** | **5** | **[Latest](https://github.com/RoxyBasicNeedBot/Krypton-Player/releases/latest)** | **[0](https://github.com/RoxyBasicNeedBot/Krypton-Player/issues)** |
+| **0** | **0** | **0** | **0** | **[Latest](https://github.com/Arup-04/Krypton-Player/releases/latest)** | **[0](https://github.com/Arup-04/Krypton-Player/issues)** |
 
-<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Dec 24, 2026 • 22:20 UTC</i></sub>
+<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Dec 25, 2026 • 03:57 UTC</i></sub>
 
 </div>
 <!-- BOT:STATS:END -->
@@ -490,11 +490,11 @@ License    : GNU Affero General Public License v3.0
   <!-- BOT:ACTIVITY:START -->
 | Commit | Message | Author | Date |
 | :---: | :--- | :--- | :---: |
-| [`ee1125a`](https://github.com/RoxyBasicNeedBot/Krypton-Player/commit/ee1125a8641dcfe3191cd2bcf54044daf22c3fee) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
-| [`8f780df`](https://github.com/RoxyBasicNeedBot/Krypton-Player/commit/8f780dfad3db194ddf189938b73ecf3683bbaaaa) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
-| [`3f3a889`](https://github.com/RoxyBasicNeedBot/Krypton-Player/commit/3f3a8895bfb164fdd2ff5fae2dd6d12e262e8e00) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
-| [`16f3369`](https://github.com/RoxyBasicNeedBot/Krypton-Player/commit/16f336934ed02ab6892e3fe50a23e53476f57ec2) | feat(ios): full SwiftUI/MPVKit/TDLib parity, Secrets.plist injection,... | `@RoxyBasicNeedBot` | Dec 24, 2026 |
-| [`0260cad`](https://github.com/RoxyBasicNeedBot/Krypton-Player/commit/0260cadc115272bf1d42c4b37c043e1d65fcc45b) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
+| [`cd6cb3f`](https://github.com/Arup-04/Krypton-Player/commit/cd6cb3f4d5ceea38ca88139183dfb3e17481e675) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
+| [`ee1125a`](https://github.com/Arup-04/Krypton-Player/commit/ee1125a8641dcfe3191cd2bcf54044daf22c3fee) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
+| [`8f780df`](https://github.com/Arup-04/Krypton-Player/commit/8f780dfad3db194ddf189938b73ecf3683bbaaaa) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
+| [`3f3a889`](https://github.com/Arup-04/Krypton-Player/commit/3f3a8895bfb164fdd2ff5fae2dd6d12e262e8e00) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
+| [`16f3369`](https://github.com/Arup-04/Krypton-Player/commit/16f336934ed02ab6892e3fe50a23e53476f57ec2) | feat(ios): full SwiftUI/MPVKit/TDLib parity, Secrets.plist injection,... | `@RoxyBasicNeedBot` | Dec 24, 2026 |
 <!-- BOT:ACTIVITY:END -->
 </details>
 
