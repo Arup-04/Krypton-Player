@@ -477,9 +477,9 @@ License    : GNU Affero General Public License v3.0
 
 | ⭐ Stars | 🍴 Forks | 📥 Total Downloads | 👀 Watchers | 🏷️ Latest Release | 🐛 Open Issues |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **0** | **0** | **0** | **0** | **[Latest](https://github.com/Arup-04/Krypton-Player/releases/latest)** | **[0](https://github.com/Arup-04/Krypton-Player/issues)** |
+| **0** | **0** | **0** | **1** | **[Latest](https://github.com/Arup-04/Krypton-Player/releases/latest)** | **[0](https://github.com/Arup-04/Krypton-Player/issues)** |
 
-<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Dec 26, 2026 • 12:10 UTC</i></sub>
+<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Dec 26, 2026 • 21:15 UTC</i></sub>
 
 </div>
 <!-- BOT:STATS:END -->
@@ -490,11 +490,11 @@ License    : GNU Affero General Public License v3.0
   <!-- BOT:ACTIVITY:START -->
 | Commit | Message | Author | Date |
 | :---: | :--- | :--- | :---: |
+| [`a547832`](https://github.com/Arup-04/Krypton-Player/commit/a547832d65de94beeca9557bfcad7371e2eba925) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 26, 2026 |
 | [`0105a82`](https://github.com/Arup-04/Krypton-Player/commit/0105a8242918056ce3fde80b0cab3c4763069ec4) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 26, 2026 |
 | [`172cef2`](https://github.com/Arup-04/Krypton-Player/commit/172cef24ac7c9cfb96d283c642c02ddd1730d340) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 25, 2026 |
 | [`4c1e9b5`](https://github.com/Arup-04/Krypton-Player/commit/4c1e9b5a49cacdfb312e9a832a00cedecc012583) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 25, 2026 |
 | [`c6ea717`](https://github.com/Arup-04/Krypton-Player/commit/c6ea7177dc9187f42eb3f456cf95eb1411f5b477) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 25, 2026 |
-| [`cd6cb3f`](https://github.com/Arup-04/Krypton-Player/commit/cd6cb3f4d5ceea38ca88139183dfb3e17481e675) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 24, 2026 |
 <!-- BOT:ACTIVITY:END -->
 </details>
 
