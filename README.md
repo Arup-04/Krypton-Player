@@ -479,7 +479,7 @@ License    : GNU Affero General Public License v3.0
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **0** | **0** | **0** | **1** | **[Latest](https://github.com/Arup-04/Krypton-Player/releases/latest)** | **[0](https://github.com/Arup-04/Krypton-Player/issues)** |
 
-<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Jan 01, 2027 • 23:01 UTC</i></sub>
+<sub>🤖 <i>Auto-synced by <b>Krypton README Bot</b> &bull; Last updated: Jan 02, 2027 • 04:12 UTC</i></sub>
 
 </div>
 <!-- BOT:STATS:END -->
@@ -490,11 +490,11 @@ License    : GNU Affero General Public License v3.0
   <!-- BOT:ACTIVITY:START -->
 | Commit | Message | Author | Date |
 | :---: | :--- | :--- | :---: |
+| [`b8bc4f1`](https://github.com/Arup-04/Krypton-Player/commit/b8bc4f150fc89c6c8cdd1922a77139c862fc22f8) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Jan 01, 2027 |
 | [`775ec16`](https://github.com/Arup-04/Krypton-Player/commit/775ec16f2ea95937f3d8e54e9b25dd422539cf44) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Jan 01, 2027 |
 | [`3f9560c`](https://github.com/Arup-04/Krypton-Player/commit/3f9560ca9381a4d190181d13ef8bead223527aed) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Jan 01, 2027 |
 | [`e40c005`](https://github.com/Arup-04/Krypton-Player/commit/e40c00504e93a8e368eba647937933607349b36b) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 31, 2026 |
 | [`46976d0`](https://github.com/Arup-04/Krypton-Player/commit/46976d0ef6334b95dc2cae2ae04b0627d08a3c81) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 31, 2026 |
-| [`2e1c0b8`](https://github.com/Arup-04/Krypton-Player/commit/2e1c0b852c68db12c584dc3d972a696dc740f1ce) | docs(readme): auto-update live stats, releases & contributors [skip ci] | `@github-actions[bot]` | Dec 31, 2026 |
 <!-- BOT:ACTIVITY:END -->
 </details>
 
